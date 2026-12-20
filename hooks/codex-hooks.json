@@ -1,0 +1,4 @@
+{
+  "description": "Codex copy: no hooks. The Claude Code file is hooks.json; its modules field is not valid in Codex.",
+  "hooks": {}
+}

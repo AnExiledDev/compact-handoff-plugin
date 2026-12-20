@@ -1,0 +1,6 @@
+{
+  "name": "compact-handoff",
+  "version": "0.13.0",
+  "description": "Replaces the engine's compaction with a subagent's handoff, and measures whether it can be one",
+  "hooks": "./hooks/codex-hooks.json"
+}
